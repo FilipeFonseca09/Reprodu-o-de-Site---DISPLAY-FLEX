@@ -1,0 +1,334 @@
+*{
+    font-family: "Poppins", sans-serif;
+    padding: 0%;
+    margin: 0%;
+    box-sizing: border-box  ;
+}
+
+header{
+    width: 20%;
+    height: 100vh;
+    color:#f1f1f1;
+    background-color: #f1f1f1;
+    position: sticky;
+    top: 0;
+    left: 0;
+    padding: 50px;
+    
+}
+
+header>div {
+    display: flex;
+    width: 100%;
+    height: 100%;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: center;
+}
+
+
+.imgredonda{
+    border-radius: 50%;
+    width: 160px;
+    height: 160px;
+    object-fit: cover;
+
+}
+.menu {
+    text-align: center;   
+}
+
+.traco a:hover {
+    text-decoration: underline;
+    color: black;
+}
+.LOUI{
+    text-align: center;
+    font-family: "Poppins", sans-serif;
+    color: black;
+    text-decoration: none;
+    font-size: 85%;
+}
+
+.a{
+    margin: 1px color #000;
+    text-decoration: none;
+    color: grey;
+    font-weight: 700;
+    font-family: "Montserrat", sans-serif;
+    font-size: 100%;
+}
+.Newsletter{
+    color: black;
+    text-align: center;
+    font-family: "Poppins", sans-serif;
+    font-weight: 700;
+    font-size: 110%;
+}
+
+body{
+    display: flex;
+
+}
+input[type="text"]{
+    display: flex;
+ box-sizing: border-box;
+  border: 0.5px solid #dedede;
+  height: 5.5vh;
+  width: 27vh;
+    padding-left: 20px;
+}
+input[type="text"]:focus{
+     border-color: #ffffff;
+    outline: none;
+    
+    
+}
+
+
+ .direita{
+    display: flex;
+    flex-direction: column;
+    width: 50%;
+    padding-top: 20vh;
+    
+
+}
+
+#span1{
+    color: #ccb78f;
+}
+
+a{
+    text-decoration: none;
+    color: black;
+}
+
+.direita p {
+    color: #9999
+}
+
+#hello{
+   
+    color: #bfbfbf;
+ 
+    padding-left: 7vh; 
+    font-family: "Montserrat", sans-serif;
+}
+
+.luie{
+   
+
+    padding-left: 7vh;
+    font-size: 40px;
+    font-family: "Herr Von Muellerhoff", cursive;
+}
+
+.smith{
+
+    padding-left: 7vh;
+    font-size: 36px;
+    font-family: "Montserrat", sans-serif;
+}
+
+#p {
+  
+
+    padding-left: 7vh;
+    font-size:18px;
+    font-family: "Montserrat", sans-serif;
+}
+
+.luis{
+    margin-top: -60px;
+    position: absolute;
+    opacity: 10%;
+    font-size: 77px;
+    font-family: "Montserrat", sans-serif;
+         
+    
+}
+
+form {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+form>img {
+    position: absolute;
+    right: 6%;
+    bottom: 23%
+}
+
+main{
+    display: flex;
+    
+}
+.twitter{
+    height: 26vh;
+
+}
+.icones img{
+    height: 26px;
+    width: 26px;
+    margin-left: 50px;
+
+}
+
+.nada{
+    font-family: "Herr Von Muellerhoff", cursive;
+    font-size: 40px;
+    margin-left: -480px;
+    margin-top: 640px;
+}
+
+.insta{
+  margin-top: 80%;
+  margin-left: -34%;
+  text-transform: uppercase;
+  letter-spacing: 5px;
+  flex-wrap: wrap;
+  
+
+}
+.imagens{
+  display: flex;
+  height: 193.8px;
+  margin-top: 85%;
+  margin-left: -50%;
+  object-fit: cover;
+  flex-wrap: wrap;
+
+  
+}
+.img1{
+  height: 193px;
+  width: 200px;
+  object-fit: cover;
+}
+.img2{
+  height: 193px;
+  width: 200px;
+  object-fit: cover;
+}
+.img3{
+  height: 193px;
+  width: 200px;
+  object-fit: cover;
+}
+.img4{
+  height: 193px;
+  width: 200px;
+  object-fit: cover;
+}
+.img5{
+  height: 193px;
+  width: 200px;
+  object-fit: cover;
+}
+
+.recent{
+    display: flex;
+    margin-top: 400px;
+}
+footer{
+    margin-top: 1667px;
+    margin-left: -1090px;
+    background-color: #242423;
+    width: 100%;
+    height: 560.1px;
+}
+.primeiro{
+    margin-top: -300px;
+    margin-left: 100px;
+}
+.photos{
+    padding: 0%;
+}
+.mu1{
+    width: 91.6px;
+    height: 100px;
+    object-fit: cover;
+}
+.mu2{
+    width: 91.6px;
+    height: 100px;
+    object-fit: cover;
+}
+.mu3{
+    width: 91.6px;
+    height: 100px;
+    object-fit: cover;
+}
+.mu4{
+    width: 91.6px;
+    height: 100px;
+    object-fit: cover;
+}
+.mu5{
+    width: 91.6px;
+    height: 100px;
+    object-fit: cover;
+}
+.segundo{
+    margin-left: 600px;
+    margin-top: -240px;
+}
+hr{
+    width: 299px;
+    height: 0.009px;
+    border-color: rgb(94, 94, 94);
+}
+.terceiro{
+    margin-left: 1000px;
+    margin-top: -310px;
+}
+.coisa{
+    margin-top: 200px;
+    margin-left: 100px;
+    color: #ffffff80;
+    font-size: 14px;
+    font-family: "Montserrat", Arial, sans-serif;
+}
+.recent{
+    color: white;
+    font-size: 16px;
+    font-family: "Poppins", Arial, sans-serif;
+}
+.ar{
+    color: white;
+    font-size: 16px;
+    font-family: "Poppins", Arial, sans-serif;
+}
+.kkk{
+    color: #ffffff80;
+    font-size: 14px;
+    font-family: "Montserrat", Arial, sans-serif;
+}
+.ui{
+    color: white;
+    font-size: 16px;
+    font-family: "Poppins", Arial, sans-serif;
+}
+.ll{
+    color: #242423;
+}
+.ww{
+    color: #ffffff80;
+    font-size: 14px;
+    font-family: "Montserrat", Arial, sans-serif;
+}
+.numero{
+    color: #ffffff80;
+    font-size: 14px;
+    font-family: "Montserrat", Arial, sans-serif;
+}
+
+
+
+
+
+
+
